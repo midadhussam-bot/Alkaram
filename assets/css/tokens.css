@@ -1,0 +1,167 @@
+/* ==========================================================================
+   نظام التصميم V2 — مكتب الكرم لخدمات الحج والعمرة
+   Luxury Editorial Travel Identity | Emerald · Sage · Warm Ivory · Matte Gold · Charcoal
+   (خالي تماماً من اللون الأزرق — تدرجات 50 إلى 900 كاملة)
+   ========================================================================== */
+
+:root {
+  /* 1. الأخضر الزمردي الداكن (اللون الرئيسي — الوقار والثقة) */
+  --emerald-50:  #eef5f1;
+  --emerald-100: #d5e7dd;
+  --emerald-200: #add0bc;
+  --emerald-300: #7bb396;
+  --emerald-400: #4c9270;
+  --emerald-500: #297352;
+  --emerald-600: #1b5b3e;
+  --emerald-700: #11472f;
+  --emerald-800: #0a3823;
+  --emerald-900: #052416;
+
+  /* 2. الأخضر الهادئ المتوسط (المساحات المساندة والتوازن البصري) */
+  --sage-50:  #f3f6f3;
+  --sage-100: #e2eae3;
+  --sage-200: #c6d4c8;
+  --sage-300: #a0b8a4;
+  --sage-400: #77977d;
+  --sage-500: #57785e;
+  --sage-600: #435f49;
+  --sage-700: #354c3a;
+  --sage-800: #293b2d;
+  --sage-900: #1f2e22;
+
+  /* 3. العاجي الدافئ (الخلفيات التحريرية والراحة البصرية) */
+  --ivory-50:  #fdfcf9;
+  --ivory-100: #f8f5ee;
+  --ivory-200: #f0e9da;
+  --ivory-300: #e4d9c2;
+  --ivory-400: #d4c3a1;
+  --ivory-500: #bfa87e;
+  --ivory-600: #a48b60;
+  --ivory-700: #856e48;
+  --ivory-800: #685537;
+  --ivory-900: #4e3f28;
+
+  /* 4. الذهبي المطفي (التفاصيل الدقيقة والفخامة الهادئة) */
+  --gold-50:  #fbf7ec;
+  --gold-100: #f4ead0;
+  --gold-200: #e6d29c;
+  --gold-300: #d6b66a;
+  --gold-400: #c59d47;
+  --gold-500: #b28832;
+  --gold-600: #946d24;
+  --gold-700: #75551c;
+  --gold-800: #5b4217;
+  --gold-900: #453212;
+
+  /* 5. الفحمي (النصوص الراقية والتباين المريح) */
+  --charcoal-50:  #f7f7f5;
+  --charcoal-100: #ecebe8;
+  --charcoal-200: #d8d5d0;
+  --charcoal-300: #b8b5ae;
+  --charcoal-400: #908c85;
+  --charcoal-500: #6f6b65;
+  --charcoal-600: #56534e;
+  --charcoal-700: #403e3a;
+  --charcoal-800: #292825;
+  --charcoal-900: #181715;
+
+  /* المتغيرات الدلالية (Semantic Layer) */
+  --color-white: #ffffff;
+  --bg-page: var(--ivory-100);
+  --bg-surface: var(--color-white);
+  --bg-surface-warm: var(--ivory-50);
+  --bg-tinted: var(--sage-50);
+  --bg-dark: var(--emerald-800);
+  --bg-darker: var(--emerald-900);
+
+  --text-primary: var(--charcoal-900);
+  --text-secondary: var(--charcoal-700);
+  --text-muted: var(--charcoal-500);
+  --text-on-dark: var(--ivory-50);
+  --text-on-dark-muted: var(--ivory-300);
+
+  --brand-primary: var(--emerald-800);
+  --brand-primary-hover: var(--emerald-700);
+  --brand-accent: var(--gold-500);
+  --brand-accent-light: var(--gold-300);
+
+  --border-hairline: rgba(10, 56, 35, 0.10);
+  --border-subtle: var(--ivory-300);
+  --border-gold: rgba(197, 157, 71, 0.42);
+  --border-dark: rgba(248, 245, 238, 0.14);
+
+  /* حالات التنبيه المتناسقة */
+  --state-success-bg: var(--emerald-50);
+  --state-success-text: var(--emerald-800);
+  --state-success-border: var(--emerald-200);
+  --state-warn-bg: var(--gold-50);
+  --state-warn-text: var(--gold-900);
+  --state-warn-border: var(--gold-200);
+  --state-error-bg: #fdf2f0;
+  --state-error-text: #84281e;
+  --state-error-border: #d99b92;
+
+  /* الخطوط العربية المعتمدة */
+  --font-heading: 'Alexandria', 'Segoe UI', Tahoma, Arial, sans-serif;
+  --font-body: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, Arial, sans-serif;
+
+  /* مقياس الخطوط المتجاوب */
+  --text-xs:   0.78rem;
+  --text-sm:   0.88rem;
+  --text-base: 1rem;
+  --text-md:   1.08rem;
+  --text-lg:   1.22rem;
+  --text-xl:   clamp(1.32rem, 2vw, 1.55rem);
+  --text-2xl:  clamp(1.68rem, 3vw, 2.35rem);
+  --text-3xl:  clamp(2rem, 4.2vw, 3.05rem);
+  --text-hero: clamp(2.15rem, 5vw, 3.8rem);
+
+  /* نظام المسافات والحاويات */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  --container-max: 1240px;
+  --container-narrow: 920px;
+  --container-prose: 74ch;
+  --header-height: 78px;
+  --section-py: clamp(3.75rem, 7.5vw, 6.5rem);
+  --section-py-compact: clamp(2.75rem, 5vw, 4.25rem);
+
+  /* الزوايا والظلال الطبقية */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 30px;
+  --radius-pill: 9999px;
+
+  --shadow-xs: 0 2px 8px rgba(5, 36, 22, 0.04);
+  --shadow-sm: 0 6px 20px rgba(5, 36, 22, 0.06);
+  --shadow-md: 0 14px 36px rgba(5, 36, 22, 0.09);
+  --shadow-lg: 0 24px 56px rgba(5, 36, 22, 0.14);
+  --shadow-xl: 0 32px 72px rgba(5, 36, 22, 0.20);
+
+  /* طبقات z-index منظمة */
+  --z-header: 1000;
+  --z-progress: 1050;
+  --z-float: 950;
+  --z-backdrop: 1100;
+  --z-drawer: 1110;
+  --z-modal: 1300;
+  --z-lightbox: 2000;
+  --z-toast: 2100;
+
+  /* الانتقالات */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 170ms;
+  --dur-base: 290ms;
+  --dur-slow: 540ms;
+}

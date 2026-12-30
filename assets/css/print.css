@@ -1,0 +1,72 @@
+/* ==========================================================================
+   تنسيق الطباعة وحفظ PDF V2 — دليل أداء العمرة (A4 عربي احترافي)
+   ========================================================================== */
+
+@page {
+  size: A4;
+  margin: 15mm 14mm;
+}
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #181715 !important;
+    font-size: 10.2pt !important;
+    line-height: 1.72 !important;
+  }
+
+  .top-utility,
+  .site-header,
+  .site-footer,
+  .floating-stack,
+  .reading-progress,
+  .reader-toolbar,
+  .guide-toc,
+  .companion-card,
+  .page-hero,
+  .cta-banner,
+  .stage-pager,
+  .no-print,
+  .toast {
+    display: none !important;
+  }
+
+  .print-only-header {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 11pt;
+    margin-bottom: 14pt;
+    border-bottom: 2px solid #0a3823;
+  }
+
+  .print-only-header img { height: 42pt; width: auto; }
+  .print-only-meta { text-align: left; font-size: 8.8pt; color: #403e3a; line-height: 1.55; }
+
+  .section { padding: 0 !important; background: #ffffff !important; }
+  .container, .guide-layout { display: block !important; max-width: 100% !important; padding: 0 !important; }
+
+  .guide-article {
+    border: none !important;
+    border-bottom: 1px solid #e4d9c2 !important;
+    border-radius: 0 !important;
+    padding: 0 0 13pt 0 !important;
+    margin-bottom: 13pt !important;
+    box-shadow: none !important;
+  }
+
+  h2, h3 { page-break-after: avoid; break-after: avoid; }
+
+  .dua-card, .fiqh-note, .diagram-box, .notice-box, .landmark-card, tr {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .diagram-box svg { max-height: 230pt !important; }
+  a { text-decoration: none !important; color: #0a3823 !important; }
+}
