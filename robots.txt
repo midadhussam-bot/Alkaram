@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# استبدل الرابط أدناه بنطاق موقعك الفعلي عند النشر
+Sitemap: https://alkaram-travel.example/sitemap.xml

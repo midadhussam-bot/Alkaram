@@ -1,0 +1,23 @@
+{
+  "name": "مكتب الكرم لخدمات الحج والعمرة",
+  "short_name": "مكتب الكرم",
+  "description": "رحلات الحج والعمرة، حجوزات تذاكر الطيران، والتأشيرات السياحية لجميع دول العالم — سوريا – إدلب – أرمناز / سلقين.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8f5ee",
+  "theme_color": "#0a3823",
+  "icons": [
+    {
+      "src": "assets/images/logo/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/images/logo/logo-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
