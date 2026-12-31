@@ -44,4 +44,4 @@ document.addEventListener('click',e=>{const d=e.target.dataset;
  if(d.go)go(+d.go);if(d.lap){lap=+d.lap;render();document.querySelector(`[data-lap="${lap}"]`).focus()}
  if(d.zoom){const v=document.querySelector('svg'),z=+d.zoom,w=300/z;v.setAttribute('viewBox',`${150-w/2} ${150-w/2} ${w} ${w}`)}});
 $('prev').onclick=()=>go(n-1);$('next').onclick=()=>go(n+1);render();
-</script></body></html>
+</script><script src="assets/js/tawaf-3d.js"></script></body></html>
