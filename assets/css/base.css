@@ -12,11 +12,14 @@ html {
   direction: rtl;
   scroll-behavior: smooth;
   font-size: 16px;
+  max-width: 100%;
+  overflow-x: clip;
   -webkit-text-size-adjust: 100%;
 }
 
 body {
   margin: 0;
+  max-width: 100%;
   font-family: var(--font-body);
   font-size: var(--text-base);
   line-height: 1.82;
@@ -288,6 +291,19 @@ ul, ol {
   .grid-4 { grid-template-columns: repeat(4, 1fr); }
 }
 
+
+/* منع التمرير الأفقي داخل عناصر الشبكات (CSS Grid Mobile Protection) */
+.grid-2 > *,
+.grid-3 > *,
+.grid-4 > *,
+.hero__grid > *,
+.services-bento > *,
+.guide-layout > *,
+.companion-stage > *,
+.contact-grid > * {
+  min-width: 0;
+}
+
 /* مؤشر التحميل والهياكل (Loading States) */
 .is-loading {
   opacity: 0.55;
@@ -323,14 +339,19 @@ ul, ol {
   to { transform: rotate(360deg); }
 }
 
-/* الظهور التدريجي الناعم */
+/* الظهور التدريجي الآمن — ظاهر دائماً افتراضياً ولا يختفي أبداً إذا تأخر أو تعطل JS */
 .reveal {
-  opacity: 0;
-  transform: translateY(18px);
+  opacity: 1;
+  transform: none;
   transition: opacity var(--dur-slow) var(--ease-out), transform var(--dur-slow) var(--ease-out);
 }
 
-.reveal.is-visible {
+html.js-reveal-ready .reveal.reveal-pending {
+  opacity: 0;
+  transform: translateY(16px);
+}
+
+html.js-reveal-ready .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
 }
