@@ -21,6 +21,8 @@
       dhikrLabel: 'توجيه شرعي عند الإهلال',
       dhikr: 'لَبَّيْكَ اللَّهُمَّ عُمْرَةً.',
       source: 'متفق على مشروعية الإهلال بالنسك عند الميقات — صحيح البخاري ومسلم',
+      photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Mosque_of_Mecca1.jpg?width=960", caption: "المسجد الحرام",
+
       svg: '<svg viewBox="0 0 280 185" aria-label="رسم توضيحي للاستعداد"><rect x="8" y="8" width="264" height="169" rx="14" fill="#052416" stroke="#c59d47" stroke-opacity="0.45"/><path d="M140 32 C100 58 84 80 84 138 L196 138 C196 80 180 58 140 32 Z" fill="none" stroke="#d6b66a" stroke-width="2.2"/><circle cx="140" cy="92" r="24" fill="#11472f" stroke="#d6b66a" stroke-width="1.8"/><path d="M130 92 l7 7 l14 -15" fill="none" stroke="#fbf7ec" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="140" y="160" text-anchor="middle" fill="#e6d29c" font-size="11.5" font-family="Alexandria, sans-serif">إخلاص النية والتهيؤ للميقات</text></svg>'
     },
     {
@@ -35,6 +37,8 @@
       dhikrLabel: 'لفظ التلبية الثابت',
       dhikr: 'لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لَا شَرِيكَ لَكَ.',
       source: 'متفق عليه: رواه البخاري (1549) ومسلم (1184)',
+      photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Ihrams_for_Ukra_and_Hajj.jpg?width=960", caption: "ملابس الإحرام",
+
       svg: '<svg viewBox="0 0 280 185" aria-label="رسم توضيحي للميقات"><rect x="8" y="8" width="264" height="169" rx="14" fill="#052416" stroke="#c59d47" stroke-opacity="0.45"/><circle cx="140" cy="88" r="50" fill="none" stroke="#d6b66a" stroke-dasharray="5 4" stroke-width="1.8"/><rect x="126" y="74" width="28" height="28" fill="#11472f" stroke="#d6b66a" stroke-width="2"/><line x1="126" y1="82" x2="154" y2="82" stroke="#d6b66a" stroke-width="2.2"/><circle cx="92" cy="64" r="6" fill="#d6b66a"/><text x="64" y="54" fill="#fbf7ec" font-size="10.5" font-family="Alexandria, sans-serif">الجحفة</text><text x="140" y="160" text-anchor="middle" fill="#e6d29c" font-size="11.5" font-family="Alexandria, sans-serif">الإهلال بالعمرة قبل تجاوز الميقات</text></svg>'
     },
     {
@@ -49,6 +53,8 @@
       dhikrLabel: 'التلبية المتواصلة',
       dhikr: 'لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لَا شَرِيكَ لَكَ.',
       source: 'ثبت عن ابن عمر وغيره قطع التلبية عند الشروع في الطواف',
+      photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Masjid_al-Haram_2022.jpg?width=960", caption: "المسجد الحرام، مقصد الملبّين",
+
       svg: '<svg viewBox="0 0 280 185" aria-label="رسم توضيحي للتوجه إلى مكة"><rect x="8" y="8" width="264" height="169" rx="14" fill="#052416" stroke="#c59d47" stroke-opacity="0.45"/><path d="M40 124 Q140 42 236 102" fill="none" stroke="#d6b66a" stroke-width="2.4" stroke-dasharray="6 4"/><circle cx="40" cy="124" r="5.5" fill="#7bb396"/><rect x="216" y="84" width="28" height="30" fill="#11472f" stroke="#d6b66a" stroke-width="2"/><line x1="216" y1="93" x2="244" y2="93" stroke="#d6b66a" stroke-width="2.4"/><text x="140" y="160" text-anchor="middle" fill="#e6d29c" font-size="11.5" font-family="Alexandria, sans-serif">التلبية في الطريق حتى بدء الطواف</text></svg>'
     },
     {
@@ -63,6 +69,8 @@
       dhikrLabel: 'دعاء دخول المسجد',
       dhikr: 'بِسْمِ اللهِ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللهِ، اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ.',
       source: 'صحيح مسلم (713) وأبو داود والنسائي',
+      photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Inside_Masjid_al-Haram.jpg?width=960", caption: "داخل المسجد الحرام",
+
       svg: '<svg viewBox="0 0 280 185" aria-label="رسم توضيحي لدخول المسجد الحرام"><rect x="8" y="8" width="264" height="169" rx="14" fill="#052416" stroke="#c59d47" stroke-opacity="0.45"/><path d="M92 140 L92 80 Q92 52 140 32 Q188 52 188 80 L188 140" fill="none" stroke="#d6b66a" stroke-width="2.5"/><path d="M108 140 L108 86 Q108 66 140 50 Q172 66 172 86 L172 140" fill="#11472f" fill-opacity="0.6" stroke="#c59d47" stroke-width="1.5"/><text x="140" y="160" text-anchor="middle" fill="#e6d29c" font-size="11.5" font-family="Alexandria, sans-serif">الدخول باليمنى بخشوع وسكينة</text></svg>'
     },
     {
@@ -78,6 +86,8 @@
       dhikrLabel: 'بين الركن اليماني والحجر الأسود',
       dhikr: 'رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ.',
       source: 'سورة البقرة: 201 — رواه أبو داود (1892)',
+      photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Masjid_al-Haram%2C_Tawaf_20092012_1130PM_%288008466944%29.jpg?width=960", caption: "الطواف حول الكعبة",
+
       svg: '<svg viewBox="0 0 280 185" aria-label="رسم توضيحي لاتجاه الطواف"><rect x="8" y="8" width="264" height="169" rx="14" fill="#052416" stroke="#c59d47" stroke-opacity="0.45"/><circle cx="140" cy="86" r="54" fill="none" stroke="#d6b66a" stroke-width="2" stroke-dasharray="6 3"/><polygon points="193,76 187,90 199,90" fill="#d6b66a"/><rect x="122" y="68" width="36" height="36" fill="#11472f" stroke="#d6b66a" stroke-width="2"/><line x1="122" y1="77" x2="158" y2="77" stroke="#d6b66a" stroke-width="2.4"/><path d="M122 62 A18 15 0 0 1 158 62" fill="none" stroke="#a0b8a4" stroke-width="2"/><circle cx="158" cy="104" r="4.5" fill="#d6b66a"/><text x="140" y="160" text-anchor="middle" fill="#e6d29c" font-size="11.5" font-family="Alexandria, sans-serif">7 أشواط عكس عقارب الساعة</text></svg>'
     },
     {
@@ -92,6 +102,8 @@
       dhikrLabel: 'الآية المأثورة عند التوجه إلى المقام',
       dhikr: 'وَاتَّخِذُوا مِن مَّقَامِ إِبْرَاهِيمَ مُصَلًّى.',
       source: 'سورة البقرة: 125 — صحيح مسلم (1218)',
+      photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Maqam_Ibrahim%2C_Makkah.jpg?width=960", caption: "مقام إبراهيم",
+
       svg: '<svg viewBox="0 0 280 185" aria-label="رسم توضيحي لمقام إبراهيم"><rect x="8" y="8" width="264" height="169" rx="14" fill="#052416" stroke="#c59d47" stroke-opacity="0.45"/><rect x="122" y="42" width="36" height="62" rx="18" fill="#11472f" stroke="#d6b66a" stroke-width="2"/><line x1="104" y1="108" x2="176" y2="108" stroke="#d6b66a" stroke-width="2"/><rect x="102" y="118" width="76" height="20" rx="5" fill="none" stroke="#a0b8a4" stroke-width="1.6"/><text x="140" y="160" text-anchor="middle" fill="#e6d29c" font-size="11.5" font-family="Alexandria, sans-serif">ركعتان خلف المقام أو بالمسجد</text></svg>'
     },
     {
@@ -107,6 +119,8 @@
       dhikrLabel: 'الذكر الثابت على الصفا والمروة (ثلاثاً مع الدعاء بينها)',
       dhikr: 'لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ، أَنْجَزَ وَعْدَهُ، وَنَصَرَ عَبْدَهُ، وَهَزَمَ الْأَحْزَابَ وَحْدَهُ.',
       source: 'صحيح مسلم (1218) من حديث جابر رضي الله عنه',
+      photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Sa%27y_between_Safa_and_Marwa_01.jpg?width=960", caption: "السعي بين الصفا والمروة",
+
       svg: '<svg viewBox="0 0 280 185" aria-label="رسم توضيحي لمسار السعي"><rect x="8" y="8" width="264" height="169" rx="14" fill="#052416" stroke="#c59d47" stroke-opacity="0.45"/><circle cx="226" cy="86" r="20" fill="#11472f" stroke="#d6b66a" stroke-width="2"/><text x="226" y="90" text-anchor="middle" fill="#fbf7ec" font-size="10.5" font-family="Alexandria, sans-serif">الصفا</text><circle cx="54" cy="86" r="20" fill="#11472f" stroke="#d6b66a" stroke-width="2"/><text x="54" y="90" text-anchor="middle" fill="#fbf7ec" font-size="10.5" font-family="Alexandria, sans-serif">المروة</text><rect x="116" y="58" width="48" height="56" rx="6" fill="#297352" fill-opacity="0.4" stroke="#7bb396" stroke-dasharray="3 2"/><line x1="200" y1="76" x2="80" y2="76" stroke="#d6b66a" stroke-width="2.2"/><polyline points="88,71 79,76 88,81" fill="none" stroke="#d6b66a" stroke-width="2.2"/><line x1="80" y1="96" x2="200" y2="96" stroke="#a0b8a4" stroke-width="2.2"/><polyline points="192,91 201,96 192,101" fill="none" stroke="#a0b8a4" stroke-width="2.2"/><text x="140" y="160" text-anchor="middle" fill="#e6d29c" font-size="11.5" font-family="Alexandria, sans-serif">7 أشواط: البداية بالصفا والختام بالمروة</text></svg>'
     },
     {
@@ -121,6 +135,8 @@
       dhikrLabel: 'ختاماً',
       dhikr: 'تقبّل الله عمرتك وسعيك، وجعلها عمرةً مبرورةً وسعياً مشكوراً وذنباً مغفوراً.',
       source: 'فضل الحلق والتقصير في الصحيحين (البخاري 1727، مسلم 1301)',
+      photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Marwah.JPG?width=960", caption: "المروة، حيث ينتهي السعي",
+
       svg: '<svg viewBox="0 0 280 185" aria-label="رسم توضيحي لإتمام العمرة"><rect x="8" y="8" width="264" height="169" rx="14" fill="#052416" stroke="#c59d47" stroke-opacity="0.45"/><circle cx="140" cy="84" r="36" fill="#11472f" stroke="#d6b66a" stroke-width="2.5"/><path d="M123 84 l12 12 l23 -25" fill="none" stroke="#e6d29c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><text x="140" y="160" text-anchor="middle" fill="#e6d29c" font-size="11.5" font-family="Alexandria, sans-serif">التحلل التام وإتمام مناسك العمرة</text></svg>'
     }
   ];
@@ -246,7 +262,7 @@
           '</div>' +
           counterHtml +
         '</div>' +
-        '<div class="companion-visual">' + step.svg + '</div>' +
+        '<div class="companion-media"><figure class="companion-photo"><img src="' + step.photo + '" alt="' + step.caption + '" loading="lazy"><figcaption>' + step.caption + '</figcaption></figure>' + (/الطواف|السعي/.test(step.svg.slice(0,90)) ? '<div class="companion-visual">' + step.svg + '</div>' : '') + '</div>' +
       '</div>' +
       '<div class="companion-nav">' +
         '<div class="cluster">' +
