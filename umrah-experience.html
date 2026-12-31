@@ -1,0 +1,47 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>عش تجربة العمرة | مكتب الكرم</title><meta name="description" content="تعرّف على مناسك العمرة خطوة بخطوة، مع مخطط تفاعلي للطواف والسعي ومراجع شرعية.">
+<link rel="icon" href="assets/images/logo/favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--g:#0b3b2e;--d:#07261e;--i:#f6f0e2;--o:#bd9d5f}
+*{box-sizing:border-box}body{margin:0;background:var(--d);color:var(--i);font:1.05rem/1.9 "IBM Plex Sans Arabic",sans-serif}
+main,header{max-width:44rem;margin:auto;padding:1rem}h1,h2{font-family:Alexandria,sans-serif;line-height:1.5}
+a{color:var(--o)}button{font:inherit;min-height:44px;min-width:44px;border:1px solid var(--o);background:none;color:var(--i);border-radius:2rem;padding:.2rem 1rem;cursor:pointer}
+button[aria-pressed=true]{background:var(--o);color:var(--d)}button:disabled{opacity:.35}:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0}svg{width:100%;max-height:60vh;background:var(--g);border-radius:1rem}svg text{fill:var(--i);font-size:12px;text-anchor:middle}
+.path{fill:none;stroke:var(--o);stroke-width:3;stroke-dasharray:8 6}.note{border-inline-start:3px solid var(--o);padding-inline-start:1rem}small{opacity:.8}
+</style></head><body>
+<header><a href="index.html">العودة إلى مكتب الكرم</a><h1>عش تجربة العمرة</h1></header>
+<main><nav class="row" id="nav" aria-label="مراحل العمرة"></nav><section id="view" aria-live="polite"></section>
+<div class="row"><button id="prev">المرحلة السابقة</button><button id="next">المرحلة التالية</button></div>
+<p class="note"><small>محتوى تعليمي لا يغني عن سؤال أهل العلم.</small></p><p><a id="wa" target="_blank" rel="noopener">استفسر عن رحلات العمرة عبر واتساب</a></p></main>
+<script src="assets/data/site-config.js"></script><script src="assets/data/umrah-stages.js"></script>
+<script>
+const S=UMRAH_STAGES,$=id=>document.getElementById(id),seen=new Set();let n=0,lap=1;
+$('wa').href=ALKARAM_CONFIG.buildWhatsAppUrl('السلام عليكم، أود الاستفسار عن رحلات العمرة.');
+const items=a=>a.map(x=>`<li>${x}</li>`).join('');
+function diagram(k){
+ const back=k=='sai'&&lap%2==0;
+ const art=k=='tawaf'?`<path class="path" d="M255 255V45H45V255Z"/><path d="M108 105C108 55 192 55 192 105" fill="none" stroke="#f6f0e2" stroke-width="5"/><text x="150" y="65">الحِجر</text><rect x="105" y="105" width="90" height="90" fill="#111" stroke="#bd9d5f"/><text x="150" y="155">الكعبة</text><circle cx="195" cy="195" r="9" fill="#bd9d5f"/><text x="220" y="220">الحجر الأسود</text><text x="80" y="220">الركن اليماني</text>`
+ :`<path class="path" d="M270 150H30"/><path d="M190 135v30M120 135v30" stroke="#4ade80" stroke-width="6"/><text x="155" y="190">بين العلمين</text><text x="270" y="125">الصفا</text><text x="30" y="125">المروة</text>`;
+ const route=k=='tawaf'?'M255 255V45H45V255Z':back?'M30 150H270':'M270 150H30';
+ const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ const dot=still?'':`<circle r="8" fill="#fff"><animateMotion dur="7s" repeatCount="indefinite" path="${route}"/></circle>`;
+ const info=k=='tawaf'?`الشوط ${lap}: يبدأ وينتهي عند الحجر الأسود.${lap<4?' يُسن فيه الرمل للرجال.':''}`:`الشوط ${lap}: ${back?'من المروة إلى الصفا':'من الصفا إلى المروة'}.`;
+ return `<div class="row">${[1,2,3,4,5,6,7].map(i=>`<button data-lap="${i}" aria-pressed="${i==lap}" aria-label="الشوط ${i}">${i}</button>`).join('')}</div>
+ <svg viewBox="0 0 300 300" role="img" aria-label="مخطط توضيحي. ${info}">${art}${dot}</svg><p><strong>${info}</strong></p>
+ <div class="row">${[1,1.5].map(z=>`<button data-zoom="${z}">${z==1?'الحجم العادي':'تكبير'}</button>`).join('')}</div>
+ <small>مخطط غير مرسوم بمقياس. اختيار الشوط للتعليم فقط ولا يغني عن العد أثناء النسك.</small>`;
+}
+function render(){
+ const s=S[n];seen.add(n);
+ $('nav').innerHTML=S.map((x,i)=>`<button data-go="${i}" aria-pressed="${i==n}">${x.t}</button>`).join('');
+ $('view').innerHTML=`<h2>${s.t}</h2>${s.k?diagram(s.k):''}<ul>${items(s.p)}</ul>${s.h?`<h3>${s.h}</h3><ul>${items(s.l)}</ul>`:''}${s.n?`<p class="note">${s.n}</p>`:''}${s.end?`<ul>${S.slice(0,-1).map((x,i)=>`<li>${seen.has(i)?'✓ اطّلعت على':'○ لم تطّلع على'} ${x.t}</li>`).join('')}</ul>`:''}${s.r?`<p><small>المراجع: ${s.r}</small></p>`:''}`;
+ $('prev').disabled=!n;$('next').disabled=n==S.length-1;
+}
+function go(i){n=i;lap=1;render();scrollTo(0,0)}
+document.addEventListener('click',e=>{const d=e.target.dataset;
+ if(d.go)go(+d.go);if(d.lap){lap=+d.lap;render();document.querySelector(`[data-lap="${lap}"]`).focus()}
+ if(d.zoom){const v=document.querySelector('svg'),z=+d.zoom,w=300/z;v.setAttribute('viewBox',`${150-w/2} ${150-w/2} ${w} ${w}`)}});
+$('prev').onclick=()=>go(n-1);$('next').onclick=()=>go(n+1);render();
+</script></body></html>

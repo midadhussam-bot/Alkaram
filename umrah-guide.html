@@ -66,8 +66,9 @@
         <picture>
           <source media="(max-width: 640px)" srcset="assets/images/logo/logo-mobile.webp" type="image/webp">
           <source srcset="assets/images/logo/logo-nav.webp" type="image/webp">
-          <img class="brand-logo" src="assets/images/logo/logo-nav.png" alt="شعار مكتب الكرم لخدمات الحج والعمرة" width="164" height="58">
+          <img class="brand-logo" src="assets/images/logo/logo-nav.png" alt="شعار مكتب الكرم لخدمات الحج والعمرة" width="164" height="58" onerror="this.closest('.brand-link').classList.add('is-fallback')">
         </picture>
+        <span class="brand-fallback" aria-hidden="true"><span>مكتب الكرم<small>لخدمات الحج والعمرة</small></span></span>
       </a>
 
       <nav class="main-nav" aria-label="التنقل الرئيسي">

@@ -64,8 +64,9 @@
         <picture>
           <source media="(max-width: 640px)" srcset="assets/images/logo/logo-mobile.webp" type="image/webp">
           <source srcset="assets/images/logo/logo-nav.webp" type="image/webp">
-          <img class="brand-logo" src="assets/images/logo/logo-nav.png" alt="شعار مكتب الكرم لخدمات الحج والعمرة" width="164" height="58">
+          <img class="brand-logo" src="assets/images/logo/logo-nav.png" alt="شعار مكتب الكرم لخدمات الحج والعمرة" width="164" height="58" onerror="this.closest('.brand-link').classList.add('is-fallback')">
         </picture>
+        <span class="brand-fallback" aria-hidden="true"><span>مكتب الكرم<small>لخدمات الحج والعمرة</small></span></span>
       </a>
 
       <nav class="main-nav" aria-label="التنقل الرئيسي">
@@ -76,6 +77,7 @@
               <a class="nav-dropdown__item" href="service-visas.html"><strong>التأشيرات السياحية</strong><span>استشارات وتجهيز الملفات لكل الدول</span></a></div></div>
         <a class="nav-link" href="trips.html">رحلات الحج والعمرة</a>
         <a class="nav-link" href="umrah-guide.html">دليل أداء العمرة</a>
+        <a class="nav-link" href="umrah-experience.html"><span>عش تجربة العمرة</span></a>
         <a class="nav-link" href="gallery.html">معرض الصور</a>
         <a class="nav-link" href="faq.html">الأسئلة الشائعة</a>
         <a class="nav-link" href="contact.html">تواصل معنا</a>
@@ -115,6 +117,7 @@
           <a class="is-active" href="service-visas.html">التأشيرات السياحية</a></div>
       <a class="mobile-drawer__link" href="trips.html"><span>رحلات الحج والعمرة</span></a>
       <a class="mobile-drawer__link" href="umrah-guide.html"><span>دليل أداء العمرة</span></a>
+      <a class="mobile-drawer__link" href="umrah-experience.html"><span>عش تجربة العمرة</span></a>
       <a class="mobile-drawer__link" href="gallery.html"><span>معرض الصور</span></a>
       <a class="mobile-drawer__link" href="faq.html"><span>الأسئلة الشائعة</span></a>
       <a class="mobile-drawer__link" href="contact.html"><span>تواصل معنا</span></a>
