@@ -10,9 +10,9 @@ window.ALKARAM_GALLERY = [
     category: 'makkah',
     categoryLabel: 'مكة المكرمة',
     title: 'رحاب المسجد الحرام ومكة المكرمة',
-    caption: 'إطار بصري معماري يعبر عن سكينة المسجد الحرام — مهيأ للاستبدال بصورة فوتوغرافية مرخصة للحرم المكي.',
-    image: 'assets/images/photos/hero-haram.webp',
-    alt: 'لوحة بصرية بانورامية ترمز إلى المسجد الحرام',
+    caption: 'صورة معماري يعبر عن سكينة المسجد الحرام — مهيأ للاستبدال بصورة فوتوغرافية مرخصة للحرم المكي.',
+    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/The_Kaaba_during_Hajj.jpg?width=1280',
+    alt: 'صورة بانورامية ترمز إلى المسجد الحرام',
     width: 1600,
     height: 900
   },
@@ -22,7 +22,7 @@ window.ALKARAM_GALLERY = [
     categoryLabel: 'مكة المكرمة',
     title: 'الأقواس المعمارية في الحرم المكي',
     caption: 'تصميم طولي مستلهم من جماليات الأقواس والعمارة الإسلامية — إطار عام متناسق مع هوية المكتب.',
-    image: 'assets/images/photos/makkah-arch-tall.webp',
+    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kaaba%2C_Masjid_Al_Haram%2C_Mecca.jpg?width=1280',
     alt: 'لوحة طولية مستلهمة من الأقواس المعمارية الإسلامية',
     width: 800,
     height: 1080
@@ -32,9 +32,9 @@ window.ALKARAM_GALLERY = [
     category: 'madinah',
     categoryLabel: 'المدينة المنورة',
     title: 'المسجد النبوي الشريف والمدينة المنورة',
-    caption: 'إطار بصري هادئ يستحضر طمأنينة المدينة المنورة والقبة الخضراء — جاهز لصور مرخصة.',
-    image: 'assets/images/photos/madinah-nabawi.webp',
-    alt: 'لوحة بصرية مستلهمة من المسجد النبوي الشريف',
+    caption: 'صورة هادئ يستحضر طمأنينة المدينة المنورة والقبة الخضراء — جاهز لصور مرخصة.',
+    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Al-Masjid_an-Nabawi.jpg?width=1280',
+    alt: 'صورة مستلهمة من المسجد النبوي الشريف',
     width: 1200,
     height: 800
   },
@@ -44,7 +44,7 @@ window.ALKARAM_GALLERY = [
     categoryLabel: 'المدينة المنورة',
     title: 'مآذن المدينة المنورة وسكينة الزيارة',
     caption: 'لوحة طولية مستلهمة من طابع مآذن المسجد النبوي — مخصصة لاستبدالها بصورة فوتوغرافية حقيقية.',
-    image: 'assets/images/photos/madinah-minaret-tall.webp',
+    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Al-Masjid_al-Nabawi_01.jpg?width=1280',
     alt: 'لوحة طولية مستلهمة من مآذن المسجد النبوي',
     width: 800,
     height: 1040
@@ -54,8 +54,8 @@ window.ALKARAM_GALLERY = [
     category: 'makkah',
     categoryLabel: 'مكة المكرمة',
     title: 'الكعبة المشرفة — قبلة المسلمين',
-    caption: 'لوحة بصرية هندسية مستلهمة من الكعبة المشرفة — لا تُنسب إلى رحلة خاصة وتُستبدل بصورة فوتوغرافية مرخصة.',
-    image: 'assets/images/photos/makkah-kaaba.webp',
+    caption: 'صورة الكعبة المشرفة — لا تُنسب إلى رحلة خاصة وتُستبدل بصورة فوتوغرافية مرخصة.',
+    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Masjid_al-Haram_2022.jpg?width=1280',
     alt: 'تصميم هندسي مستلهم من الكعبة المشرفة',
     width: 1200,
     height: 800
@@ -66,7 +66,7 @@ window.ALKARAM_GALLERY = [
     categoryLabel: 'رحلات العمرة',
     title: 'مشاهد الطواف والسعي والسكينة الإيمانية',
     caption: 'إطار تعبيري يرمز إلى انسيابية الطواف — مساحة مخصصة للصور التوثيقية المعتمدة لاحقاً.',
-    image: 'assets/images/photos/tawaf-sai.webp',
+    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Al-Haram_mosque_-_Flickr_-_Al_Jazeera_English.jpg?width=1280',
     alt: 'تصميم بصري يعبر عن الطواف والمناسك',
     width: 1200,
     height: 800
@@ -77,7 +77,7 @@ window.ALKARAM_GALLERY = [
     categoryLabel: 'السفر والطيران',
     title: 'بوصلة الوجهات الدولية والتخطيط للسفر',
     caption: 'إطار طولي يعبر عن التخطيط المنظم للسفر والرحلات الدولية عبر مكتب الكرم.',
-    image: 'assets/images/photos/travel-compass-tall.webp',
+    image: 'assets/Images/Photos/travel-compass-tall.webp',
     alt: 'تصميم طولي يعبر عن بوصلة السفر الدولي',
     width: 800,
     height: 980
@@ -88,7 +88,7 @@ window.ALKARAM_GALLERY = [
     categoryLabel: 'السفر والطيران',
     title: 'حجوزات الطيران والرحلات الجوية الدولية',
     caption: 'تنظيم مسارات الطيران وحجز التذاكر لمختلف الوجهات الدولية — إطار عام جاهز لصور الطيران المرخصة.',
-    image: 'assets/images/photos/flights-aviation.webp',
+    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Airplane_wing_sky_and_clouds.jpg?width=1280',
     alt: 'تصميم بصري يعبر عن حجوزات الطيران والسفر الجوي',
     width: 1200,
     height: 800
@@ -99,7 +99,7 @@ window.ALKARAM_GALLERY = [
     categoryLabel: 'السفر والطيران',
     title: 'التأشيرات السياحية لجميع دول العالم',
     caption: 'استشارات ومتابعة ملفات التأشيرات السياحية وفق المتطلبات القنصلية الرسمية لكل دولة.',
-    image: 'assets/images/photos/visas-travel.webp',
+    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Wing_with_morning_sunrise_sky.jpg?width=1280',
     alt: 'تصميم بصري يعبر عن التأشيرات السياحية والسفر العالمي',
     width: 1200,
     height: 800
@@ -110,7 +110,7 @@ window.ALKARAM_GALLERY = [
     categoryLabel: 'رحلات العمرة',
     title: 'النقل السياحي والانتقالات المنظمة',
     caption: 'تنسيق النقل السياحي المريح بين المطارات والفنادق والحرمين الشريفين.',
-    image: 'assets/images/photos/tourist-bus.webp',
+    image: 'assets/Images/Photos/tourist-bus.webp',
     alt: 'تصميم بصري يعبر عن الحافلات والنقل السياحي',
     width: 1200,
     height: 800
@@ -121,7 +121,7 @@ window.ALKARAM_GALLERY = [
     categoryLabel: 'خدمات المكتب',
     title: 'خيارات الإقامة الفندقية المريحة',
     caption: 'تنسيق خيارات الإقامة الملائمة للمعتمرين والمسافرين وفق التوفر الرسمي المعتمد.',
-    image: 'assets/images/photos/luxury-hotel.webp',
+    image: 'assets/Images/Photos/luxury-hotel.webp',
     alt: 'تصميم بصري يعبر عن خدمات الإقامة الفندقية',
     width: 1200,
     height: 800
@@ -132,8 +132,8 @@ window.ALKARAM_GALLERY = [
     categoryLabel: 'خدمات المكتب',
     title: 'الاستقبال وخدمة المراجعين في مكتب الكرم',
     caption: 'مساحة مخصصة لإدراج الصور الحقيقية لمقر مكتب الكرم في إدلب – أرمناز / سلقين وفريق العمل فور تزويدها من الإدارة.',
-    image: 'assets/images/photos/office-hospitality.webp',
-    alt: 'إطار بصري مخصص لصور خدمات مكتب الكرم',
+    image: 'assets/Images/Photos/office-hospitality.webp',
+    alt: 'صورة مخصص لصور خدمات مكتب الكرم',
     width: 1200,
     height: 800
   }
