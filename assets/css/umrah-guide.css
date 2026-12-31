@@ -474,3 +474,8 @@
   margin-top: 0;
   margin-bottom: 0.45rem;
 }
+
+.companion-media{display:grid;gap:12px;align-content:start}
+.companion-photo{margin:0}
+.companion-photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px}
+.companion-photo figcaption{text-align:center;font-size:.85rem;padding-top:6px}
