@@ -1104,3 +1104,21 @@
   opacity: 1;
   transform: translateY(0);
 }
+
+/* تحسينات الهاتف وأزرار حجم الخط */
+html:has([data-font-size="sm"].is-active){font-size:90%}
+html:has([data-font-size="lg"].is-active){font-size:122%}
+.companion-photo img[src*="Tawaf_2009"]{aspect-ratio:16/9}
+.card__media:has(img[src*="luxury-hotel"],img[src*="office-hospitality"],img[src*="tourist-bus"]) img{display:none}
+.card__media:has(img[src*="luxury-hotel"],img[src*="office-hospitality"],img[src*="tourist-bus"]){min-height:4.5rem;aspect-ratio:auto;height:4.5rem;background:#0b3b2e}
+@media(max-width:700px){
+h1{font-size:clamp(1.6rem,7.5vw,2.2rem)}h2{font-size:clamp(1.35rem,6vw,1.75rem)}h3{font-size:1.15rem}
+.floating-stack .guide-float{display:none!important}
+.floating-stack{transform:scale(.8);transform-origin:bottom left}
+main{padding-bottom:4rem}
+.companion-steps-dots{flex-wrap:nowrap!important;justify-content:flex-start!important;overflow-x:auto;padding-bottom:.5rem}
+.companion-steps-dots>*{flex:0 0 auto}
+.companion-nav{display:grid!important;grid-template-columns:1fr 1fr;gap:.6rem}
+.companion-nav *{width:100%}
+.companion-nav>:last-child:nth-child(odd){grid-column:1/-1}
+}
