@@ -37,7 +37,7 @@
       dhikrLabel: 'لفظ التلبية الثابت',
       dhikr: 'لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لَا شَرِيكَ لَكَ.',
       source: 'متفق عليه: رواه البخاري (1549) ومسلم (1184)',
-      photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Ihrams_for_Ukra_and_Hajj.jpg?width=960", caption: "ملابس الإحرام",
+      photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Ihram_clothing_during_Hajj.jpg?width=960", caption: "ملابس الإحرام",
 
       svg: '<svg viewBox="0 0 280 185" aria-label="رسم توضيحي للميقات"><rect x="8" y="8" width="264" height="169" rx="14" fill="#052416" stroke="#c59d47" stroke-opacity="0.45"/><circle cx="140" cy="88" r="50" fill="none" stroke="#d6b66a" stroke-dasharray="5 4" stroke-width="1.8"/><rect x="126" y="74" width="28" height="28" fill="#11472f" stroke="#d6b66a" stroke-width="2"/><line x1="126" y1="82" x2="154" y2="82" stroke="#d6b66a" stroke-width="2.2"/><circle cx="92" cy="64" r="6" fill="#d6b66a"/><text x="64" y="54" fill="#fbf7ec" font-size="10.5" font-family="Alexandria, sans-serif">الجحفة</text><text x="140" y="160" text-anchor="middle" fill="#e6d29c" font-size="11.5" font-family="Alexandria, sans-serif">الإهلال بالعمرة قبل تجاوز الميقات</text></svg>'
     },
@@ -53,7 +53,7 @@
       dhikrLabel: 'التلبية المتواصلة',
       dhikr: 'لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لَا شَرِيكَ لَكَ.',
       source: 'ثبت عن ابن عمر وغيره قطع التلبية عند الشروع في الطواف',
-      photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Masjid_al-Haram_2022.jpg?width=960", caption: "المسجد الحرام، مقصد الملبّين",
+      photo: "https://commons.wikimedia.org/wiki/Special:FilePath/The_Kaaba_during_Hajj.jpg?width=960", caption: "المسجد الحرام، مقصد الملبّين",
 
       svg: '<svg viewBox="0 0 280 185" aria-label="رسم توضيحي للتوجه إلى مكة"><rect x="8" y="8" width="264" height="169" rx="14" fill="#052416" stroke="#c59d47" stroke-opacity="0.45"/><path d="M40 124 Q140 42 236 102" fill="none" stroke="#d6b66a" stroke-width="2.4" stroke-dasharray="6 4"/><circle cx="40" cy="124" r="5.5" fill="#7bb396"/><rect x="216" y="84" width="28" height="30" fill="#11472f" stroke="#d6b66a" stroke-width="2"/><line x1="216" y1="93" x2="244" y2="93" stroke="#d6b66a" stroke-width="2.4"/><text x="140" y="160" text-anchor="middle" fill="#e6d29c" font-size="11.5" font-family="Alexandria, sans-serif">التلبية في الطريق حتى بدء الطواف</text></svg>'
     },
